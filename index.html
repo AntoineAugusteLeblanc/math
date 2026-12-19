@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drive exchange files</title>
+<meta name="description" content="A personal tool that shows its owner's Google Drive as a folder on their own computer.">
+<style>
+  :root { color-scheme: light dark; --bg: #fbfaf7; --text: #23262b; --soft: #5b616b; --line: #dcd9d1; --link: #1c5d99; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17191c; --text: #e8e6e1; --soft: #a5abb5; --line: #34383e; --link: #8dbdea; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Ubuntu, sans-serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .5rem; }
+  .lead { color: var(--soft); font-size: 1.15rem; margin: 0; }
+  li { margin: .35rem 0; }
+  a { color: var(--link); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>drive exchange files</h1>
+  <p class="lead">A personal tool that shows its owner's Google Drive as a normal folder on their own computer.</p>
+
+  <h2>What it does</h2>
+  <p>drive exchange files connects one Linux computer to its owner's Google Drive. Once connected, the owner can open, save, move and delete their Drive files in the computer's file manager, and the changes appear in Google Drive.</p>
+  <p>It uses <a href="https://rclone.org/">rclone</a>, a free and open-source program, to make the connection.</p>
+
+  <h2>Who it is for</h2>
+  <p>It is a private project for its owner's personal use. It is not a product or a service, and it is not offered to the public.</p>
+
+  <h2>Why it asks for access to Google Drive</h2>
+  <ul>
+    <li>To list the owner's files and folders.</li>
+    <li>To open files the owner chooses.</li>
+    <li>To save, move or delete files when the owner does so in the folder.</li>
+  </ul>
+  <p>The <a href="privacy.html">privacy policy</a> explains how this data is handled.</p>
+
+  <footer>
+    <p><a href="privacy.html">Privacy policy</a></p>
+    <p>This project is not affiliated with or endorsed by Google or rclone. Google Drive is a trademark of Google LLC.</p>
+  </footer>
+</main>
+</body>
+</html>
